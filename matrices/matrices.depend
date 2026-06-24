@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1584205422 source:c:\users\usuario\desktop\trabajo_topicos\matrices\main.c
+
+1780442372 source:c:\users\usuario\desktop\trabajo_topicos\matrices\matriz.c
+	<stdlib.h>
+	<string.h>
+	"matriz.h"
+
+1780442384 c:\users\usuario\desktop\trabajo_topicos\matrices\matriz.h
+	<stdlib.h>
+	<stdio.h>
+

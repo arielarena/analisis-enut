@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1584205422 source:c:\users\usuario\desktop\trabajo_topicos\tdavector\main.c
+
+1780442250 source:c:\users\usuario\desktop\trabajo_topicos\tdavector\vector.c
+	"vector.h"
+
+1780442263 c:\users\usuario\desktop\trabajo_topicos\tdavector\vector.h
+	<stddef.h>
+	<stdbool.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+

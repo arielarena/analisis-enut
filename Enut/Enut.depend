@@ -1,0 +1,94 @@
+# depslib dependency file v1.0
+1780356192 source:c:\users\agust\onedrive\desktop\trabajo_topicos\enut\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<locale.h>
+	"../TDAVector/vector.h"
+
+1780108576 c:\users\agust\onedrive\desktop\trabajo_topicos\tdavector\vector.h
+	<stdlib.h>
+	<stdbool.h>
+
+1780426890 source:c:\users\usuario\desktop\trabajo_topicos\matriz\matriz.c
+	<stdlib.h>
+	<string.h>
+	"matriz.h"
+
+1780426892 c:\users\usuario\desktop\trabajo_topicos\matriz\matriz.h
+	<stdlib.h>
+	<stdio.h>
+
+1780428347 source:c:\users\usuario\desktop\trabajo_topicos\tdavector2\vector.c
+	"vector.h"
+
+1780426888 c:\users\usuario\desktop\trabajo_topicos\tdavector2\vector.h
+	<stddef.h>
+	<stdbool.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+
+1780691514 source:c:\users\usuario\desktop\trabajo_topicos\enut\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"../tdavector/vector.h"
+	"../matrices/matriz.h"
+	"../funcionesGenericas/funciones.h"
+	"../CodRet/CodRet.h"
+
+1780600594 c:\users\usuario\desktop\trabajo_topicos\tdavector\vector.h
+	<stddef.h>
+	<stdbool.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	"../CodRet/CodRet.h"
+
+1780442384 c:\users\usuario\desktop\trabajo_topicos\matrices\matriz.h
+	<stdlib.h>
+	<stdio.h>
+
+1780599994 c:\users\usuario\desktop\trabajo_topicos\enut\codret.h
+
+1780600602 c:\users\usuario\desktop\trabajo_topicos\funcionesgenericas\funciones.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"../CodRet/CodRet.h"
+
+1780600656 c:\users\usuario\desktop\trabajo_topicos\codret\codret.h
+
+1780691534 source:c:\users\usuario\desktop\tp_tópicos_2026_1c_jueves_punto_y_coma\enut\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"../tdavector/vector.h"
+	"../matrices/matriz.h"
+	"../funcionesGenericas/funciones.h"
+	"../CodRet/CodRet.h"
+
+1780600594 c:\users\usuario\desktop\tp_tópicos_2026_1c_jueves_punto_y_coma\tdavector\vector.h
+	<stddef.h>
+	<stdbool.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	"../CodRet/CodRet.h"
+
+1780600656 c:\users\usuario\desktop\tp_tópicos_2026_1c_jueves_punto_y_coma\codret\codret.h
+
+1780442384 c:\users\usuario\desktop\tp_tópicos_2026_1c_jueves_punto_y_coma\matrices\matriz.h
+	<stdlib.h>
+	<stdio.h>
+
+1780600602 c:\users\usuario\desktop\tp_tópicos_2026_1c_jueves_punto_y_coma\funcionesgenericas\funciones.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"../CodRet/CodRet.h"
+
